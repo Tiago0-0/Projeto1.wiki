@@ -1,3 +1,5 @@
+Home | [Página 2](pagina2]
+
 # A sintaxe básica do markdown
 Cada parágrafo é
 indicado com
