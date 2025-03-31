@@ -1,4 +1,4 @@
-[Home](Home)
+[Home](Home) | Página 2
 
 # Sintaxe Extendida 
 
