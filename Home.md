@@ -1,4 +1,4 @@
-Home | [Página 2](pagina2]
+Home | [Página 2](pagina2)
 
 # A sintaxe básica do markdown
 Cada parágrafo é
