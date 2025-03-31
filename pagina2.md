@@ -30,4 +30,4 @@ Apenas válido no github
 > [!WARNING]
 > Este texto é um aviso
 
-[voltar à Home](Home)
+[Home](Home)
